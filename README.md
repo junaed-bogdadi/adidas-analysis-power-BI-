@@ -1,90 +1,167 @@
-# Adidas Sales Performance Analysis
+<div align="center">
 
-An interactive Power BI dashboard exploring Adidas sales, operating profit, product performance, and regional distribution.
+# ADIDAS — Sales Performance Analytics
 
-## Project Overview
+### Retail Business Intelligence | Sales Strategy | Profitability Analysis
 
-This project analyses the Adidas US sales dataset through regional, retailer, product, and monthly comparisons.
+An interactive Power BI project designed to explore
+sales performance, regional market distribution,
+retailer contribution, and product-level business insights.
 
-The dashboard presents financial and sales indicators alongside interactive region and date filters to support exploratory business analysis.
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-181717?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
+![Retail Analytics](https://img.shields.io/badge/Retail_Analytics-1565C0?style=for-the-badge)
 
-The displayed date slicer spans **January 1, 2020 to December 31, 2021**.
+[Dashboard](#dashboard-preview) •
+[Business Insights](#key-business-insights) •
+[DAX Measures](#dax-measure-library) •
+[Download Project](#download-project)
+
+</div>
+
+---
+
+## Executive Summary
+
+This project transforms historical Adidas US sales data
+into an interactive business intelligence reporting
+solution using Microsoft Power BI.
+
+The report examines sales distribution across geographic
+regions, retailers, product categories, and reporting periods.
+
+The objective is to identify meaningful sales patterns,
+evaluate market contribution, and support evidence-based
+retail business decisions.
+
+---
+
+## Executive Performance Snapshot
+
+<div align="center">
+
+| Approximate Sales | Analysis Period | Sales Regions |
+|:-----------------:|:---------------:|:-------------:|
+| **$900M** | **2020–2021** | **05** |
+
+| Retailers | Product Categories | Leading Region |
+|:---------:|:------------------:|:--------------:|
+| **06** | **06** | **West** |
+
+</div>
+
+> Approximate total sales are derived from the rounded
+> regional values displayed in the dashboard.
+> Exact financial totals require source-level verification.
+
+---
 
 ## Dashboard Preview
 
-![Adidas Sales Dashboard](screenshort%201.jpeg)
+<div align="center">
+
+<img src="./screenshort%201.jpeg" alt="Adidas Sales Performance Analytics Dashboard" width="100%">
+
+*Interactive retail sales dashboard developed using Microsoft Power BI.*
+
+</div>
+
+### Dashboard Capabilities
+
+- Sales and operating profit monitoring
+- Units sold and pricing analysis
+- Regional sales distribution
+- State-level geographic visualization
+- Retailer performance comparison
+- Product category rankings
+- Monthly sales distribution
+- Interactive region and invoice-date filters
+
+---
 
 ## Business Objectives
 
-- Compare sales performance across regions and states.
-- Identify leading retailers and product categories.
-- Examine monthly sales distribution.
-- Monitor operating profit, units sold, and pricing metrics.
-- Explore regional performance through interactive filters.
+- Identify high-performing geographic markets.
+- Evaluate retailer-level sales contribution.
+- Analyze product category performance.
+- Explore monthly sales fluctuations.
+- Monitor operating profit and sales volume.
+- Evaluate pricing and operating margin metrics.
+- Identify opportunities for further business analysis.
 
-## Tools and Technologies
+---
 
-| Tool | Application |
-|---|---|
-| Power BI Desktop | Data modelling and dashboard development |
-| Power Query | Excel import, data type conversion, and month extraction |
-| DAX | Average price and margin calculations |
-| Microsoft Excel | Source dataset format |
+## Dataset Architecture
 
-## Dataset Structure
+**Source Table:** `Data Sales Adidas`
 
-The main table, `Data Sales Adidas`, contains the following fields:
+| Business Dimension | Data Attributes |
+|:-------------------|:----------------|
+| Retailer | Retailer, Retailer ID |
+| Transaction | Invoice Date |
+| Geography | Region, State, City |
+| Product | Product |
+| Sales Performance | Total Sales, Units Sold |
+| Pricing | Price per Unit |
+| Profitability | Operating Profit, Operating Margin |
+| Distribution | Sales Method |
+| Time Analysis | Month |
 
-| Field | Description |
-|---|---|
-| `Retailer` | Retailer name |
-| `Retailer ID` | Retailer identifier |
-| `Invoice Date` | Sales invoice date |
-| `Region` | Geographic sales region |
-| `State` | US state |
-| `City` | City associated with the record |
-| `Product` | Product category |
-| `Price per Unit` | Recorded unit price |
-| `Units Sold` | Quantity sold |
-| `Total Sales` | Recorded sales amount |
-| `Operating Profit` | Recorded operating profit |
-| `Operating Margin` | Recorded operating margin |
-| `Sales Method` | Sales channel or method |
-| `month` | Three-letter month label derived from Invoice Date |
+The data represents Adidas sales records within
+the United States sales dataset.
 
-The source workbook is referenced by the template but is not included in this repository.
+---
 
-## Dashboard Features
+## Analytical Workflow
 
-- Sales, profit, units sold, average price, and average margin cards.
-- Regional sales treemap.
-- State-level sales map.
-- Retailer and product sales rankings.
-- Monthly sales chart.
-- Region slicer and invoice-date range filter.
+```mermaid
+flowchart LR
+    A[Excel Dataset] --> B[Power Query]
+    B --> C[Data Transformation]
+    C --> D[Power BI Model]
+    D --> E[DAX Measures]
+    E --> F[Sales Dashboard]
+    F --> G[Business Insights]
+    G --> H[Strategic Recommendations]
+```
 
-Some KPI values are truncated in the uploaded screenshot. Exact totals should be confirmed in Power BI.
+---
 
-## Key Findings
+## Data Preparation
 
-### 1. Regional Sales Performance
+The documented data preparation process includes:
 
-| Region | Displayed Sales |
-|---|---:|
-| West | $270M |
-| Northeast | $186M |
-| Southeast | $163M |
-| South | $145M |
-| Midwest | $136M |
+- Importing source Excel data into Power BI.
+- Promoting the first row to column headers.
+- Configuring date and financial data types.
+- Preparing geographic and retailer attributes.
+- Deriving month labels from invoice dates.
+- Developing price and margin measures.
+- Building interactive analytical visualizations.
 
-The West region records the highest displayed sales, while the Midwest records the lowest.
+---
 
-Regional differences should be investigated alongside distribution coverage, retailer mix, and product demand.
+## Regional Sales Performance
 
-### 2. Retailer Sales Performance
+| Region | Sales | Approximate Contribution |
+|:-------|------:|-------------------------:|
+| West | $270M | 30.0% |
+| Northeast | $186M | 20.7% |
+| Southeast | $163M | 18.1% |
+| South | $145M | 16.1% |
+| Midwest | $136M | 15.1% |
+| **Total** | **$900M** | **100%** |
+
+> Contribution percentages are calculated using
+> rounded regional sales figures.
+
+---
+
+## Retailer Performance
 
 | Retailer | Displayed Sales |
-|---|---:|
+|:---------|----------------:|
 | West Gear | $243M |
 | Foot Locker | $220M |
 | Sports Direct | $182M |
@@ -92,14 +169,15 @@ Regional differences should be investigated alongside distribution coverage, ret
 | Amazon | $78M |
 | Walmart | $75M |
 
-West Gear leads the displayed retailer ranking, followed by Foot Locker and Sports Direct.
+West Gear leads the displayed retailer ranking,
+followed by Foot Locker and Sports Direct.
 
-Sales contribution alone does not establish retailer profitability or operational efficiency.
+---
 
-### 3. Product Sales Performance
+## Product Category Performance
 
 | Product Category | Displayed Sales |
-|---|---:|
+|:-----------------|----------------:|
 | Men's Street Footwear | $209M |
 | Women's Apparel | $179M |
 | Men's Athletic Footwear | $154M |
@@ -107,140 +185,330 @@ Sales contribution alone does not establish retailer profitability or operationa
 | Men's Apparel | $124M |
 | Women's Athletic Footwear | $107M |
 
-Men's Street Footwear generates the highest displayed sales, followed by Women's Apparel.
+The product sales figures are independently rounded
+and may not sum exactly to the overall sales total.
 
-Several product labels are truncated in the screenshot and should be expanded for clearer presentation.
+---
 
-### 4. Monthly Sales Distribution
+## Key Business Insights
 
-The displayed month totals range from approximately **$57M in March** to **$95M in July**.
+### 01 — Regional Market Leadership
 
-However, the chart's month labels are not arranged chronologically. A numeric month sort column is needed before interpreting the visual as a time trend.
+The West region generates approximately
+**$270 million in sales**, representing around
+30% of the displayed regional sales total.
 
-Month-name grouping also combines the same month across years in the selected period. A Year-Month axis would support a clearer analysis of changes over time.
+The Midwest records the lowest displayed sales
+at approximately $136 million.
 
-> Findings use rounded values visible in the dashboard screenshot. The source workbook has not been independently recalculated or validated.
+**Business Implication:** Investigate regional product
+demand, retailer coverage, and distribution strategies
+before considering resource allocation decisions.
 
-## DAX Measures
+---
 
-The following explicit measures are included in the template:
+### 02 — Retailer Contribution
 
-### Average Price per Unit
+West Gear generates approximately **$243 million**
+in sales, followed by Foot Locker at $220 million.
 
-```dax
-Avg Price Per Unite =
-AVERAGEA('Data Sales Adidas'[Price per Unit])
-```
+**Business Implication:** Evaluate retailer contribution
+alongside operating profit, distribution costs,
+and channel effectiveness.
 
-### Average Operating Margin
+Sales contribution alone does not establish
+retailer profitability.
 
-```dax
-Avg Margin =
-AVERAGE('Data Sales Adidas'[Operating Margin])
-```
+---
 
-The average margin is an arithmetic average of record-level margins. It is different from an overall margin calculated as total operating profit divided by total sales.
+### 03 — Product Category Leadership
 
-## Suggested Model Enhancements
+Men's Street Footwear generates the highest
+displayed product sales at approximately **$209 million**.
 
-The following measures are proposed improvements and are not listed as existing measures in the inspected template:
+Women's Apparel follows with approximately $179 million.
+
+**Business Implication:** Evaluate inventory requirements,
+product availability, and category-specific margins
+to support merchandising decisions.
+
+---
+
+### 04 — Monthly Sales Distribution
+
+July records the highest displayed monthly sales
+at approximately **$95 million**.
+
+March records the lowest displayed monthly sales
+at approximately $57 million.
+
+The existing month chart combines month names
+across the selected reporting years and is not
+arranged chronologically.
+
+A correctly sorted Year-Month axis is recommended
+before interpreting changes over time.
+
+---
+
+## DAX Measure Library
+
+The following measures are proposed enhancements
+using the documented source table and field names.
+
+### 01. Total Sales
 
 ```dax
 Total Sales =
-SUM('Data Sales Adidas'[Total Sales])
+SUM(
+    'Data Sales Adidas'[Total Sales]
+)
+```
 
+### 02. Total Operating Profit
+
+```dax
 Total Operating Profit =
-SUM('Data Sales Adidas'[Operating Profit])
+SUM(
+    'Data Sales Adidas'[Operating Profit]
+)
+```
 
+### 03. Total Units Sold
+
+```dax
 Total Units Sold =
-SUM('Data Sales Adidas'[Units Sold])
+SUM(
+    'Data Sales Adidas'[Units Sold]
+)
+```
 
+### 04. Average Recorded Price
+
+```dax
+Average Recorded Price =
+AVERAGE(
+    'Data Sales Adidas'[Price per Unit]
+)
+```
+
+### 05. Overall Operating Margin
+
+```dax
 Overall Operating Margin =
 DIVIDE(
     [Total Operating Profit],
-    [Total Sales]
+    [Total Sales],
+    BLANK()
 )
+```
 
+### 06. Sales per Unit
+
+```dax
 Sales per Unit =
 DIVIDE(
     [Total Sales],
-    [Total Units Sold]
+    [Total Units Sold],
+    BLANK()
 )
 ```
 
-Format Overall Operating Margin as a percentage and Total Units Sold as a number.
+### 07. Average Record-Level Margin
 
-Sales per Unit uses recorded sales and quantities. Its interpretation should be checked against the dataset's pricing and discount definitions.
+```dax
+Average Record-Level Margin =
+AVERAGE(
+    'Data Sales Adidas'[Operating Margin]
+)
+```
 
-### Month Sorting Column
+> Average Record-Level Margin and Overall Operating
+> Margin are different analytical measures.
+> Overall Operating Margin reflects total operating
+> profit divided by total sales.
+
+---
+
+## Date Intelligence Improvements
+
+### Month Number
 
 ```dax
 Month Number =
+MONTH(
+    'Data Sales Adidas'[Invoice Date]
+)
+```
+
+### Year-Month Label
+
+```dax
+Year Month =
+FORMAT(
+    'Data Sales Adidas'[Invoice Date],
+    "MMM yyyy"
+)
+```
+
+### Year-Month Sorting Column
+
+```dax
+Year Month Sort =
+YEAR('Data Sales Adidas'[Invoice Date]) * 100 +
 MONTH('Data Sales Adidas'[Invoice Date])
 ```
 
-Select the `month` column and use **Sort by column → Month Number**.
+### Sorting Implementation
 
-For analysis across multiple years, use a date table with a chronologically sorted Year-Month field.
+1. Select the existing Month column.
+2. Open Column Tools.
+3. Select Sort by Column.
+4. Choose Month Number.
+5. For multi-year reporting, select Year Month.
+6. Sort Year Month using Year Month Sort.
 
-## Analysis Workflow
+A dedicated calendar table is recommended
+for advanced time intelligence analysis.
 
-1. Import the Excel worksheet through Power Query.
-2. Promote the first row to column headers.
-3. Assign appropriate data types to dates, quantities, and financial fields.
-4. Derive abbreviated month labels from Invoice Date.
-5. Create average price and margin measures.
-6. Build regional, retailer, product, geographic, and monthly visuals.
-7. Add region and date filters.
+---
 
-## Business Recommendations
+## KPI Formatting Standards
 
-- Investigate the drivers of stronger sales in the West region.
-- Review the product and retailer mix in lower-sales regions.
-- Assess inventory requirements for leading product categories.
-- Compare retailer sales with operating profit before making allocation decisions.
-- Correct the month ordering before assessing seasonal patterns.
-- Extend the report to compare Sales Method performance.
+| Metric | Recommended Format |
+|:-------|:-------------------|
+| Total Sales | Currency |
+| Operating Profit | Currency |
+| Units Sold | Whole Number |
+| Average Recorded Price | Currency |
+| Sales per Unit | Currency |
+| Operating Margin | Percentage |
 
-These recommendations are proposed analytical actions. Their business impact has not been measured.
+Financial measures and quantity measures should
+use consistent, appropriate formatting throughout
+the dashboard.
 
-## Repository Contents
+---
 
-| File | Description |
-|---|---|
-| `adidas analysis .pbit` | Power BI report template |
-| `screenshort 1.jpeg` | Sales dashboard screenshot |
-| `README.md` | Project documentation |
+## Strategic Business Recommendations
+
+| Business Area | Recommended Action |
+|:--------------|:-------------------|
+| Regional Strategy | Investigate stronger sales in the West region |
+| Market Development | Evaluate lower-sales regional markets |
+| Retailer Management | Compare retailer sales and operating profit |
+| Inventory Planning | Review demand for leading product categories |
+| Product Strategy | Evaluate category-level profitability |
+| Pricing | Compare recorded price with realized sales per unit |
+| Sales Channels | Analyze Sales Method performance |
+| Reporting | Implement chronological time intelligence |
+
+---
+
+## Tools & Technologies
+
+| Technology | Business Application |
+|:-----------|:---------------------|
+| Microsoft Power BI | Interactive dashboard development |
+| Power Query | Data preparation and transformation |
+| DAX | Sales and profitability measures |
+| Microsoft Excel | Referenced data source |
+| Data Visualization | Retail performance reporting |
+
+---
+
+## Repository Structure
+
+```text
+adidas-analysis-power-BI-/
+│
+├── adidas analysis .pbit
+├── screenshort 1.jpeg
+└── README.md
+```
+
+---
+
+## Download Project
+
+<div align="center">
+
+[![Download Power BI Template](https://img.shields.io/badge/Download_Power_BI_Template-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](./adidas%20analysis%20.pbit)
+
+[![View Repository](https://img.shields.io/badge/View_GitHub_Repository-181717?style=for-the-badge&logo=github)](https://github.com/junaed-bogdadi/adidas-analysis-power-BI-)
+
+</div>
+
+---
 
 ## How to Open the Project
 
-1. Download or clone this repository.
-2. Open `adidas analysis .pbit` in Power BI Desktop.
-3. Obtain a compatible `Adidas US Sales Datasets.xlsx` workbook.
-4. Open Power Query and update the Source file path.
-5. Confirm the `Data Sales Adidas` worksheet.
-6. Apply changes and refresh the report.
+1. Download the Power BI template.
+2. Open the `.pbit` file using Power BI Desktop.
+3. Obtain a compatible Adidas US Sales dataset.
+4. Open Power Query Editor.
+5. Update the Excel source file path.
+6. Confirm the expected `Data Sales Adidas` worksheet.
+7. Verify field names and data types.
+8. Apply changes and refresh the dashboard.
 
-> The template references an Excel file on the author's local computer. Refreshing requires access to a compatible source workbook.
+> The original Excel source workbook is not included
+> in this repository. A compatible dataset is required
+> to refresh the Power BI template.
 
-## Limitations and Future Improvements
+---
 
-- Document the dataset source, licence, and record-level definition.
-- Include the source workbook where sharing permissions permit.
-- Replace the fixed file path with a configurable parameter.
-- Expand KPI cards to display complete labels and values.
-- Remove currency formatting from Units Sold.
-- Format operating margins consistently as percentages.
-- Distinguish average record-level margin from overall operating margin.
-- Sort months chronologically.
-- Add Year-Month trends and year-over-year comparisons.
-- Validate map locations and state-level aggregation.
-- Expand truncated product labels.
-- Validate sales, quantities, and profit before drawing financial conclusions.
-- Add sales-method comparisons and regional profit analysis.
+## Analytical Limitations
 
-## Author
+- Dashboard sales figures are rounded.
+- Some original KPI values are visually truncated.
+- Source data has not been independently recalculated.
+- The original month visualization requires chronological sorting.
+- Average margin differs from overall operating margin.
+- Geographic values require validation.
+- Sales contribution alone does not establish profitability.
 
-**Junaed Bogdadi**
+---
 
-[GitHub Profile](https://github.com/junaed-bogdadi)
+## Future Enhancements
+
+- Year-over-year sales growth analysis
+- Month-over-month performance monitoring
+- Dedicated calendar-based time intelligence
+- Regional operating profit analysis
+- Retailer profitability comparison
+- Sales method performance analytics
+- Product contribution margin analysis
+- Automated data quality validation
+- Improved KPI card and product label readability
+
+---
+
+## Project Disclaimer
+
+This is an independent educational portfolio project
+using an Adidas-labelled sales dataset.
+
+It is not an official report published by Adidas
+and does not establish the company's actual
+corporate financial performance.
+
+---
+
+## About the Author
+
+<div align="center">
+
+### Junaed Bogdadi
+
+**Data Analytics & Business Intelligence Portfolio**
+
+Power BI · DAX · Retail Analytics · Data Visualization
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Junaed_Bogdadi-181717?style=for-the-badge&logo=github)](https://github.com/junaed-bogdadi)
+
+---
+
+**Transforming Retail Data into Strategic Business Intelligence**
+
+</div>
